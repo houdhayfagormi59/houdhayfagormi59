@@ -78,10 +78,8 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 Eight bytes walk into a bar.
-The bartender asks, "Can I get you anything?"
-"Yeah," reply the bytes.
-"Make us a double."
+> 💬 A SQL statement walks into a bar and sees two tables.
+It approaches, and asks "may I join you?"
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
