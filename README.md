@@ -78,11 +78,7 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 Knock knock.
-Who's there?
-Recursion.
-Recursion who?
-Knock knock.
+> 💬 // This line doesn't actually do anything, but the code stops working when I delete it.
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
