@@ -78,7 +78,7 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 // This line doesn't actually do anything, but the code stops working when I delete it.
+> 💬 I'd tell you a joke about NAT but I would have to translate.
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
