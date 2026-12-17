@@ -78,8 +78,7 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 A SQL statement walks into a bar and sees two tables.
-It approaches, and asks "may I join you?"
+> 💬 The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
