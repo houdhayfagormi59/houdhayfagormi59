@@ -78,12 +78,7 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 "Knock, knock."
-"Who's there?"
-
-[very long pause]
-
-"Java."
+> 💬 Algorithm: A word used by programmers when they don't want to explain how their code works.
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
