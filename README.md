@@ -78,7 +78,10 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 I have a joke about Stack Overflow, but you would say it's a duplicate.
+> 💬 Eight bytes walk into a bar.
+The bartender asks, "Can I get you anything?"
+"Yeah," reply the bytes.
+"Make us a double."
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
