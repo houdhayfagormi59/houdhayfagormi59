@@ -78,8 +78,7 @@ const houhou = {
 <div align="center">
 
 <!-- JOKE_START -->
-> 💬 Have a great weekend!
-I hope your code behaves the same on Monday as it did on Friday.
+> 💬 I've got a really good UDP joke to tell you but I don’t know if you'll get it.
 <!-- JOKE_END -->
 
 *↑ joke updates every day automatically*
